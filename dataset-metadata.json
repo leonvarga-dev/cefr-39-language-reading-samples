@@ -1,0 +1,77 @@
+{
+  "title": "CEFR 39-Language Graded Reading Samples",
+  "id": "leonvarga/cefr-39-language-reading-samples",
+  "subtitle": "118 parallel CEFR A1-C1 graded story excerpts and metadata across 39 languages",
+  "description": "A clean CC-BY-4.0 multilingual reading dataset indexing 118 public Episode-1 graded mystery short stories calibrated to CEFR A1-A2, A2, B1-B2, and C1 across 39 languages (including low-resource languages such as Albanian, Catalan, Croatian, Danish, Estonian, Finnish, Hebrew, Icelandic, Latvian, Lithuanian, Maltese, Serbian, Slovak, Slovenian, Thai, and Ukrainian).\n\nEach row provides the language code, CEFR difficulty level, localized series and episode titles, total word count, a short <=250-character public opening excerpt, and a canonical link to the free interactive tap-to-explain web reader on https://contextcat.app/read.\n\nUseful for multilingual readability modeling, CEFR difficulty classification, comprehensible-input research, and cross-lingual NLP benchmarks.",
+  "isPrivate": false,
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
+  "keywords": [
+    "nlp",
+    "linguistics",
+    "education",
+    "multilingual",
+    "language",
+    "text",
+    "reading"
+  ],
+  "collaborators": [],
+  "data": [],
+  "resources": [
+    {
+      "path": "data/cefr_reading_index.csv",
+      "description": "118 CEFR-graded Episode-1 reading samples across 39 languages in RFC 4180 UTF-8 CSV format.",
+      "schema": {
+        "fields": [
+          {
+            "name": "lang_code",
+            "type": "string",
+            "description": "Language code (39 reading languages, including pt-br and zh-tw)"
+          },
+          {
+            "name": "language_name",
+            "type": "string",
+            "description": "English name of the language"
+          },
+          {
+            "name": "cefr_level",
+            "type": "string",
+            "description": "CEFR proficiency level (A1-A2, A2, B1-B2, or C1)"
+          },
+          {
+            "name": "series_title",
+            "type": "string",
+            "description": "Localized title of the graded series"
+          },
+          {
+            "name": "episode_title",
+            "type": "string",
+            "description": "Localized title of Episode 1"
+          },
+          {
+            "name": "word_count",
+            "type": "integer",
+            "description": "Word count of the full public Episode-1 passage"
+          },
+          {
+            "name": "excerpt_preview",
+            "type": "string",
+            "description": "Public opening excerpt capped at <= 250 Unicode characters"
+          },
+          {
+            "name": "interactive_reader_url",
+            "type": "string",
+            "description": "Canonical public reader URL on https://contextcat.app/read/..."
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/cefr_reading_index.jsonl",
+      "description": "Identical 118-record dataset in newline-delimited JSON (JSONL) format."
+    }
+  ]
+}
